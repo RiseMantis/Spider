@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --spider-backdrop: #F1F3F5;
+  --spider-surface: #FFFFFF;
+  --spider-surface-secondary: #F8F9FA;
+  --spider-text: #111827;
+  --spider-text-muted: #6B7280;
+  --spider-border: #E2E5E9;
+  --spider-accent: #4F46E5;
+  --spider-accent-hover: #4338CA;
+  --spider-warning: #D97706;
+  --spider-danger: #DC2626;
+  --spider-dot: #CBD5E1;
+  --spider-artboard-shadow: 0 8px 30px rgba(17, 24, 39, 0.08);
+}
+
+[data-theme="dark"] {
+  --spider-backdrop: #0E1013;
+  --spider-surface: #16191E;
+  --spider-surface-secondary: #1F232A;
+  --spider-text: #F3F4F6;
+  --spider-text-muted: #9CA3AF;
+  --spider-border: #2A2F38;
+  --spider-accent: #6366F1;
+  --spider-accent-hover: #818CF8;
+  --spider-warning: #FBBF24;
+  --spider-danger: #F87171;
+  --spider-dot: #2A303C;
+  --spider-artboard-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--spider-backdrop);
+  color: var(--spider-text);
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.spider-dot-grid {
+  background-color: var(--spider-backdrop);
+  background-image: radial-gradient(circle, var(--spider-dot) 1.25px, transparent 1.25px);
+}
+
+/* Custom crisp studio scrollbars */
+.spider-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.spider-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.spider-scroll::-webkit-scrollbar-thumb {
+  background: var(--spider-border);
+  border-radius: 3px;
+}
+
+.spider-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--spider-text-muted);
+}
+
+/* Number input clean appearance */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 0.5;
+}

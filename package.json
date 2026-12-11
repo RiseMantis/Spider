@@ -1,0 +1,39 @@
+{
+  "name": "spideyy",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@babel/generator": "^8.1.7",
+    "@babel/parser": "^8.1.7",
+    "@babel/standalone": "^8.1.7",
+    "@babel/traverse": "^8.1.7",
+    "@babel/types": "^8.1.6",
+    "@monaco-editor/react": "^4.7.0",
+    "idb": "^8.0.4",
+    "immer": "^11.2.14",
+    "lucide-react": "^1.90.0",
+    "next": "16.5.1",
+    "prettier": "^3.10.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recast": "^0.24.4",
+    "zundo": "^2.3.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
